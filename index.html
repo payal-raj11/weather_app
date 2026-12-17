@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="main">
+       <!--search portion --> 
+        <div id="search">
+        <input type="text" placeholder="Enter city" id="placeholder">
+        <button id="search_btn">
+            <img src="weather-app-img/images/search.png" alt="search">
+        </button>
+        </div>
+        <div id="error">Something went wrong. Check your internet and try again. </div>
+        <!--state portion --> 
+        <div id="state">
+            <div id="state_logo">
+                <img src="weather-app-img/images/clear.png" id="state_icon" alt="logo">
+            </div>
+             <div id="temp">7°c</div>
+            <div id="name">New York</div>
+        </div>
+       <div class="last">
+        <div class="humidity">
+            <div id="humidity_logo">
+                <img src="weather-app-img/images/humidity.png" alt="logo">
+        </div>
+        <div id="Hum_text">
+            <div id="hum_prtg">48%</div>
+        <p>Humidity</p>
+        </div>
+        
+        </div>
+         <!--speed portion -->
+        <div class="speed">
+            <div id="speed_logo">
+                 <img src="weather-app-img/images/wind.png" alt="logo">
+            </div>
+            <div id="speed_text">
+                 <div id="speed_amount">10.29 km/h
+            </div>
+            <p>wind speed</p>
+            </div>
+           
+        </div>
+        
+       </div>
+         <!--humidity portion -->
+        
+       <script src="script.js"></script>
+    </div>
+    
+</body>
+</html>
